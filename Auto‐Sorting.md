@@ -1,1 +1,1 @@
-* [Mahalanobis Distance](https://github.com/abuzarmahmood/blech_clust/wiki/Mahalanobis-Distances)
+* [Mahalanobis Distance](https://github.com/abuzarmahmood/blech_clust/wiki/Mahalanobis-Distance)
